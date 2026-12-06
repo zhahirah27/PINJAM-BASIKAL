@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  --color-status-available: #15803D;
+  --color-status-available-bg: #DCFCE7;
+  --color-status-reserved: #B45309;
+  --color-status-reserved-bg: #FEF3C7;
+  --color-status-on-loan: #1D4ED8;
+  --color-status-on-loan-bg: #DBEAFE;
+  --color-status-inspection: #6D28D9;
+  --color-status-inspection-bg: #EDE9FE;
+  --color-status-repair: #B91C1C;
+  --color-status-repair-bg: #FEE2E2;
+  --color-status-retired: #4B5563;
+  --color-status-retired-bg: #F3F4F6;
+
+  --color-light-primary: #460D6C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #5E2A84;
+  --color-light-on-primary-container: #F3DAFF;
+  --color-light-secondary: #735C00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FED65B;
+  --color-light-on-secondary-container: #3C2F00;
+  --color-light-tertiary: #3B2C00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #564100;
+  --color-light-on-tertiary-container: #FFDF95;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF7FD;
+  --color-light-on-background: #1E1A20;
+  --color-light-surface: #FFF7FD;
+  --color-light-surface-dim: #E0D7E0;
+  --color-light-surface-bright: #FFF7FD;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAF1FA;
+  --color-light-surface-container: #F4EBF4;
+  --color-light-surface-container-high: #EFE5EE;
+  --color-light-surface-container-highest: #E9E0E8;
+  --color-light-on-surface: #1E1A20;
+  --color-light-surface-variant: #EBDEEE;
+  --color-light-on-surface-variant: #4C4450;
+  --color-light-outline: #7D7481;
+  --color-light-outline-variant: #CFC3D1;
+  --color-light-inverse-surface: #332F35;
+  --color-light-inverse-on-surface: #F7EEF7;
+  --color-light-inverse-primary: #E2B6FF;
+
+  --font-display: "Afacad Flux", sans-serif;
+  --font-headline: "Afacad Flux", sans-serif;
+  --font-title: "Afacad Flux", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-display-lg-mobile {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 32px;
+    line-height: 38px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+  .text-mono-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-mono-lg {
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

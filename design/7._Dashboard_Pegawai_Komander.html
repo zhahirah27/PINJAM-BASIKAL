@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="ms"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Pegawai Komander — KomanderBasikal UiTM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a24a3c0de6de81ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'status-available': '#15803D',
+        'status-available-bg': '#DCFCE7',
+        'status-reserved': '#B45309',
+        'status-reserved-bg': '#FEF3C7',
+        'status-on-loan': '#1D4ED8',
+        'status-on-loan-bg': '#DBEAFE',
+        'status-inspection': '#6D28D9',
+        'status-inspection-bg': '#EDE9FE',
+        'status-repair': '#B91C1C',
+        'status-repair-bg': '#FEE2E2',
+        'status-retired': '#4B5563',
+        'status-retired-bg': '#F3F4F6',
+        'light-primary': '#460D6C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5E2A84',
+        'light-on-primary-container': '#F3DAFF',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED65B',
+        'light-on-secondary-container': '#3C2F00',
+        'light-tertiary': '#3B2C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#564100',
+        'light-on-tertiary-container': '#FFDF95',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF7FD',
+        'light-on-background': '#1E1A20',
+        'light-surface': '#FFF7FD',
+        'light-surface-dim': '#E0D7E0',
+        'light-surface-bright': '#FFF7FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF1FA',
+        'light-surface-container': '#F4EBF4',
+        'light-surface-container-high': '#EFE5EE',
+        'light-surface-container-highest': '#E9E0E8',
+        'light-on-surface': '#1E1A20',
+        'light-surface-variant': '#EBDEEE',
+        'light-on-surface-variant': '#4C4450',
+        'light-outline': '#7D7481',
+        'light-outline-variant': '#CFC3D1',
+        'light-inverse-surface': '#332F35',
+        'light-inverse-on-surface': '#F7EEF7',
+        'light-inverse-primary': '#E2B6FF',
+        'dark-primary': '#E2B6FF',
+        'dark-on-primary': '#49126F',
+        'dark-primary-container': '#5E2A84',
+        'dark-on-primary-container': '#F3DAFF',
+        'dark-secondary': '#E9C349',
+        'dark-on-secondary': '#3C2F00',
+        'dark-secondary-container': '#AF8D11',
+        'dark-on-secondary-container': '#281E00',
+        'dark-tertiary': '#E3C378',
+        'dark-on-tertiary': '#3E2E00',
+        'dark-tertiary-container': '#564100',
+        'dark-on-tertiary-container': '#FFDF95',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161218',
+        'dark-on-background': '#E9E0E8',
+        'dark-surface': '#161218',
+        'dark-surface-dim': '#161218',
+        'dark-surface-bright': '#3C373E',
+        'dark-surface-container-lowest': '#100D13',
+        'dark-surface-container-low': '#1E1A20',
+        'dark-surface-container': '#221E24',
+        'dark-surface-container-high': '#2D282F',
+        'dark-surface-container-highest': '#38333A',
+        'dark-on-surface': '#E9E0E8',
+        'dark-surface-variant': '#4C4450',
+        'dark-on-surface-variant': '#CFC3D1',
+        'dark-outline': '#988D9B',
+        'dark-outline-variant': '#4C4450',
+        'dark-inverse-surface': '#E9E0E8',
+        'dark-inverse-on-surface': '#332F35',
+        'dark-inverse-primary': '#7B47A1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;family=Instrument+Sans:wght@400;600&amp;family=Source+Code+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="relative min-h-screen w-full flex flex-col lg:flex-row bg-gradient-to-br from-light-surface via-light-surface-container-low to-light-primary-container/10">
+    <!-- Desktop Sidebar (PRD 12.2: sidebar for staff roles on desktop) -->
+    <aside class="w-full lg:w-72 lg:min-h-screen shrink-0 bg-light-surface-container-lowest/85 backdrop-blur-xl border-b lg:border-b-0 lg:border-r border-light-outline-variant/60 p-5 flex flex-col justify-between gap-6">
+      <div class="flex flex-col gap-6">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-[22px]">pedal_bike</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface leading-tight">KomanderBasikal</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Portal Pegawai UiTM</p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Navigasi Pegawai" class="flex flex-col gap-1.5">
+          <a href="#dashboard" aria-current="page" class="min-h-[44px] px-3.5 py-2.5 rounded-md bg-light-primary text-light-on-primary flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard Stesen</span>
+          </a>
+          <a href="#kaunter" class="min-h-[44px] px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Kaunter Pinjam</span>
+          </a>
+          <a href="#semakan" class="min-h-[44px] px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center justify-between gap-2">
+            <span class="flex items-center gap-3 whitespace-nowrap">
+              <span class="material-symbols-outlined text-[20px]">fact_check</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Semakan Pulangan</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-full bg-status-inspection-bg text-status-inspection">1</span>
+          </a>
+          <a href="#lewat" class="min-h-[44px] px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]">schedule</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Senarai Lewat</span>
+          </a>
+          <a href="#denda" class="min-h-[44px] px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]">payments</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Kutipan Denda</span>
+          </a>
+          <a href="#penyelenggaraan" class="min-h-[44px] px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]">build</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Penyelenggaraan</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Officer Profile Card -->
+      <div class="rounded-lg bg-light-surface-container-low/80 border border-light-outline-variant/60 p-3 flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXlDNI_2L8DyAoU_mHsqBtIfpYRZLvY2xAgEUEzh1yCFmZV3rNFQNECsuIE3DzlTROIXFGoAm-ne5OCTOMBayQ_f09aLpe9HffAJdcCr0CGrlpsXnuVubS-VM6lKo23B_r9dwVm8lySFb_8QwpLNldGuzXrvh0d6n1HYeTGTMACqBKyFWWkdCIaNfn-M2xXuDRjI9K61HVk83WB57MJf-oYxcYVgCO-UBzK8cB7xc--aNCad4m1ovK" alt="Sarjan Mohd Fadzli" class="w-10 h-10 rounded-full object-cover border border-light-primary/30 shrink-0" data-stitch-original-src="b9a94bf4cbd7c418===../../images/avatar_officer.jpg">
+        <div class="min-w-0">
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface leading-tight">Sarjan Mohd Fadzli</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Stesen Pusat (st_pusat)</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Bar -->
+      <header class="sticky top-0 z-20 px-4 lg:px-8 py-4 bg-light-surface-container-lowest/80 backdrop-blur-xl border-b border-light-outline-variant/50 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Operasi Stesen Pusat Komander</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">05/12/2026 · 10:45 AM (Asia/Kuala_Lumpur) · Kampus Shah Alam</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-[44px] px-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary flex items-center gap-2 whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Eksport CSV</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-4 py-2 rounded-md bg-light-primary text-light-on-primary shadow-sm flex items-center gap-2 whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">qr_code_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pinjam Kaunter (&lt;60s)</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="p-4 lg:p-8 flex flex-col gap-6 max-w-[1280px]">
+        <!-- KPI Row -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant/60 shadow-sm p-4 flex flex-col justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Basikal Tersedia</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-status-available tabular-nums">6</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-available-bg text-status-available whitespace-nowrap">50% Flit</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant/60 shadow-sm p-4 flex flex-col justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Sedang Dipinjam</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-status-on-loan tabular-nums">1</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-on-loan-bg text-status-on-loan whitespace-nowrap">KMD-003</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant/60 shadow-sm p-4 flex flex-col justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Perlu Semakan</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-status-inspection tabular-nums">1</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-inspection-bg text-status-inspection whitespace-nowrap">KMD-006</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant/60 shadow-sm p-4 flex flex-col justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Denda Belum Dibayar</span>
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-status-repair tabular-nums">RM 812</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-repair-bg text-status-repair whitespace-nowrap">2 Kes</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Main 2-Column Operations Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Return Inspection Checklist (US-O2: 7-item checklist) -->
+          <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-outline-variant/60 shadow-sm p-5 flex flex-col gap-4">
+            <header class="flex items-start justify-between gap-2">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Semakan Pulangan (KMD-006)</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chong Wei Jie (2023765432) · Trinx M136</p>
+              </div>
+              <span data-component-id="badge-status-inspection" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-status-inspection-bg text-status-inspection shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Perlu Semakan</span>
+              </span>
+            </header>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Rangka (Frame)</span>
+              </label>
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Brek (Brakes)</span>
+              </label>
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Tayar (Tyres)</span>
+              </label>
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Rantai (Chain)</span>
+              </label>
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Lampu (Lights)</span>
+              </label>
+              <label class="flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Loceng (Bell)</span>
+              </label>
+              <label class="col-span-2 flex items-center gap-2 rounded-md bg-light-surface-container-low/80 px-3 py-2">
+                <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Bakul (Basket)</span>
+              </label>
+            </div>
+
+            <footer class="flex items-center gap-3 pt-2 border-t border-light-outline-variant/40">
+              <button data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" class="flex-1 min-h-[44px] px-3 py-2 rounded-md bg-status-repair-bg text-status-repair whitespace-nowrap">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Rekod Rosak</span>
+              </button>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 min-h-[44px] px-3 py-2 rounded-md bg-light-primary text-light-on-primary shadow-sm whitespace-nowrap">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Sahkan OK</span>
+              </button>
+            </footer>
+          </section>
+
+          <!-- Fines & Overdue Table (PRD 13.5) -->
+          <section class="lg:col-span-7 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rekod Denda &amp; Akaun Disekat</h2>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Had sekatan automatik: RM 10.00 atau 3 lewat</span>
+            </div>
+
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant/60 shadow-sm">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low/80 border-b border-light-outline-variant/60">
+                  <tr>
+                    <th scope="col" class="px-4 py-3"><span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Peminjam</span></th>
+                    <th scope="col" class="px-4 py-3"><span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Jenis</span></th>
+                    <th scope="col" class="px-4 py-3"><span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Jumlah</span></th>
+                    <th scope="col" class="px-4 py-3"><span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Status</span></th>
+                    <th scope="col" class="px-4 py-3"><span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Tindakan</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/40">
+                  <tr>
+                    <td class="px-4 py-3">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Chong Wei Jie</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2023765432 · Disekat</p>
+                    </td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Kerosakan (f_002)</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-error tabular-nums">RM 12.00</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-repair-bg text-status-repair whitespace-nowrap">Belum Bayar</span>
+                    </td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <button type="button" class="min-h-[36px] px-3 py-1 rounded-md bg-light-primary text-light-on-primary whitespace-nowrap">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Tandakan Dibayar</span>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Kavitha a/p Subramaniam</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2024987654 · Digantung (3 lewat)</p>
+                    </td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Hilang KMD-012</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-error tabular-nums">RM 800.00</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-repair-bg text-status-repair whitespace-nowrap">Belum Bayar</span>
+                    </td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <button type="button" class="min-h-[36px] px-3 py-1 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary whitespace-nowrap">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Hubungi</span>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Nur Aisyah binti Kamarul</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2022123456 · Resit KMD-RCP-0001</p>
+                    </td>
+                    <td class="px-4 py-3"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Lewat 150m (f_001)</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">RM 3.00</span></td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <span data-design-text-token="label-sm" class="inline-flex items-center font-label text-label-sm px-2.5 py-0.5 rounded-full bg-status-available-bg text-status-available whitespace-nowrap">Dibayar</span>
+                    </td>
+                    <td class="px-4 py-3 whitespace-nowrap">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Selesai</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "KomanderBasikal UiTM",
+  "description": "Sistem Pinjaman Basikal Kampus Komander UiTM Shah Alam dengan imbasan QR, bantuan AI Gemini, triage kerosakan, dan dashboard pegawai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
